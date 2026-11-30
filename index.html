@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Portefólio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+
+  <!-- Todo o texto é editado no ficheiro conteudo.js -->
+
+  <header class="topo">
+    <div class="topo-interior">
+      <a class="marca" href="#">
+        <span class="monograma" id="monograma" aria-hidden="true"></span>
+        <span data-campo="nome"></span>
+      </a>
+      <nav>
+        <a href="#tecnicas">Técnicas</a>
+        <a href="#sobre-mim">Sobre mim</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="hero-texto">
+      <span class="rotulo">Portefólio de técnicas veterinárias</span>
+      <h1 data-campo="titulo"></h1>
+      <p data-campo="apresentacao"></p>
+      <a class="botao" href="#tecnicas">Ver as técnicas</a>
+    </div>
+    <img class="hero-foto" id="foto" alt="Fotografia">
+  </section>
+
+  <section id="tecnicas" class="tecnicas">
+    <div class="contentor">
+      <div class="cabecalho">
+        <span class="rotulo">Vídeos</span>
+        <h2>Técnicas aprendidas</h2>
+      </div>
+      <div class="grelha" id="lista-videos"></div>
+    </div>
+  </section>
+
+  <section id="sobre-mim" class="sobre contentor">
+    <div class="sobre-texto">
+      <span class="rotulo">Dados da aluna</span>
+      <h2>Sobre mim</h2>
+      <p data-campo="sobreMim"></p>
+    </div>
+    <dl class="dados">
+      <div><dt>Nome</dt><dd data-campo="nome"></dd></div>
+      <div><dt>Escola</dt><dd data-campo="escola"></dd></div>
+      <div id="linha-curso"><dt>Curso</dt><dd data-campo="curso"></dd></div>
+      <div><dt>Correio institucional</dt><dd><a id="email"></a></dd></div>
+    </dl>
+  </section>
+
+  <footer class="rodape contentor">
+    <span><span data-campo="nome"></span> · Portefólio</span>
+    <span data-campo="ano"></span>
+  </footer>
+
+  <script src="conteudo.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
