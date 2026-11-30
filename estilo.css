@@ -131,3 +131,7 @@ h2 { margin: 0; font-size: clamp(36px, 5vw, 52px); line-height: 1.05; }
   .tecnicas, .sobre { padding-top: 64px; padding-bottom: 64px; }
 }
 
+
+/* Cursor em forma de pegada de cão (o ponto de clique é o dedo de cima à esquerda) */
+html, body { cursor: url("assets/huella.svg") 10 7, auto; }
+a, button, [role="button"], summary, label { cursor: url("assets/huella-link.svg") 10 7, pointer; }
