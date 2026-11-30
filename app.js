@@ -14,10 +14,6 @@
   email.textContent = c.email;
   email.href = 'mailto:' + c.email;
 
-  // Iniciais do nome e do primeiro apelido para o círculo do topo (ex.: "Carmen Rodríguez Álvarez" → "CR")
-  const partes = c.nome.trim().split(/\s+/);
-  document.getElementById('monograma').textContent =
-    (partes[0][0] + (partes.length > 1 ? partes[1][0] : '')).toUpperCase();
   document.getElementById('foto').alt = 'Fotografia de ' + c.nome;
 
   const lista = document.getElementById('lista-videos');

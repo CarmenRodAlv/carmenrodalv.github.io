@@ -39,12 +39,7 @@ a:hover { color: var(--castanho); }
   display: flex; flex-wrap: wrap; gap: 12px; justify-content: space-between; align-items: center;
 }
 .marca { display: flex; align-items: center; gap: 12px; font-size: 18px; text-decoration: none; }
-.monograma {
-  width: 38px; height: 38px; border-radius: 50%;
-  background: var(--azeitona); color: var(--areia);
-  display: flex; align-items: center; justify-content: center;
-  font-size: 14px; letter-spacing: .02em;
-}
+.logo { width: 40px; height: 40px; display: block; flex: none; }
 .topo nav { display: flex; flex-wrap: wrap; gap: 4px; font-weight: 500; font-size: 15px; }
 .topo nav a {
   text-decoration: none; padding: 9px 16px; border-radius: 999px;

@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64" role="img" aria-label="Logótipo: cruz de saúde com pegada">
+  <!-- Cruz de saúde (estilo farmácia), cantos ligeiramente arredondados -->
+  <path d="M23 2h18a3 3 0 0 1 3 3v15h15a3 3 0 0 1 3 3v18a3 3 0 0 1-3 3H44v15a3 3 0 0 1-3 3H23a3 3 0 0 1-3-3V44H5a3 3 0 0 1-3-3V23a3 3 0 0 1 3-3h15V5a3 3 0 0 1 3-3z" fill="#49492F"/>
+  <!-- Contorno interior, como nas cruzes luminosas das farmácias -->
+  <path d="M25.5 6.5h13v17h17v17h-17v17h-13v-17h-17v-17h17z" fill="none" stroke="#899064" stroke-width="1.6" stroke-linejoin="round"/>
+  <!-- Pegada no centro -->
+  <g fill="#E2DCC3">
+    <path d="M32 31.2c-3 0-6.3 3.5-6.3 6.4 0 2 1.5 2.8 3 2.8 1.3 0 2.1-.6 3.3-.6s2 .6 3.3.6c1.5 0 3-.8 3-2.8 0-2.9-3.3-6.4-6.3-6.4z"/>
+    <ellipse cx="25.3" cy="29.4" rx="1.9" ry="2.4" transform="rotate(-25 25.3 29.4)"/>
+    <ellipse cx="29.2" cy="25.2" rx="2" ry="2.6" transform="rotate(-8 29.2 25.2)"/>
+    <ellipse cx="34.8" cy="25.2" rx="2" ry="2.6" transform="rotate(8 34.8 25.2)"/>
+    <ellipse cx="38.7" cy="29.4" rx="1.9" ry="2.4" transform="rotate(25 38.7 29.4)"/>
+  </g>
+</svg>
