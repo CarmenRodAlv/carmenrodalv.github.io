@@ -35,7 +35,7 @@ a:hover { color: var(--castanho); }
   border-bottom: 1px solid rgba(163, 156, 126, .45);
 }
 .topo-interior {
-  max-width: 1160px; margin: 0 auto; padding: 14px 32px;
+  max-width: none; margin: 0; padding: 14px var(--margem-hero);
   display: flex; flex-wrap: wrap; gap: 12px; justify-content: space-between; align-items: center;
 }
 .marca { display: flex; align-items: center; gap: 12px; font-size: 18px; text-decoration: none; }
@@ -50,14 +50,18 @@ a:hover { color: var(--castanho); }
 section[id] { scroll-margin-top: 72px; }
 
 /* Página inicial */
+/* Margem esquerda da página inicial e do topo: cresce com o ecrã (mín. 32px, máx. 160px) */
+:root { --margem-hero: clamp(32px, 8vw, 160px); }
 .hero { display: flex; flex-wrap: wrap; align-items: stretch; min-height: 600px; }
 .hero-texto {
   flex: 1 1 460px; min-width: 0;
-  padding: 56px 48px 96px max(32px, calc((100vw - 1160px) / 2 + 32px));
-  display: flex; flex-direction: column; justify-content: center; gap: 20px;
+  padding: 56px clamp(32px, 4vw, 80px) 96px var(--margem-hero);
+  display: flex; flex-direction: column; justify-content: center; gap: clamp(20px, 1.6vw, 32px);
 }
-.hero h1 { margin: 0; font-size: clamp(56px, 9vw, 96px); line-height: .95; letter-spacing: -.02em; }
-.hero p { margin: 0; max-width: 520px; font-size: 20px; line-height: 1.55; }
+.hero h1 { margin: 0; font-size: clamp(56px, 7vw, 150px); line-height: .95; letter-spacing: -.02em; }
+.hero p { margin: 0; max-width: 32em; font-size: clamp(18px, 1.35vw, 26px); line-height: 1.55; }
+.hero .rotulo { font-size: clamp(13px, .8vw, 16px); }
+.hero .botao { font-size: clamp(16px, 1vw, 19px); padding: .9em 1.7em; }
 .botao {
   align-self: flex-start; margin-top: 8px;
   background: var(--azeitona); color: var(--areia); text-decoration: none;
@@ -92,7 +96,25 @@ h2 { margin: 0; font-size: clamp(36px, 5vw, 52px); line-height: 1.05; }
   width: 64px; height: 64px; border-radius: 50%; background: var(--areia); color: var(--azeitona);
   display: flex; align-items: center; justify-content: center;
 }
+/* Capa do vídeo com botão de play (o vídeo só carrega ao clicar) */
+.capa { position: relative; overflow: hidden; padding: 0; font: inherit; color: inherit; }
+.capa img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; display: block; }
+.capa .play {
+  position: absolute; left: 50%; top: 76%; transform: translate(-50%, -50%);
+  box-shadow: 0 8px 24px rgba(43, 43, 28, .3); transition: transform .2s;
+}
+button.capa:hover .play { transform: translate(-50%, -50%) scale(1.1); }
+.em-breve {
+  position: absolute; left: 50%; bottom: 20px; transform: translateX(-50%); white-space: nowrap;
+  background: var(--areia); color: var(--azeitona); font-size: 13px; font-weight: 600;
+  padding: 6px 14px; border-radius: 999px;
+}
 .numero { font-size: 13px; font-weight: 600; letter-spacing: .12em; color: var(--salvia-clara); }
+/* Vídeos verticais (gravados com o telemóvel) */
+.grelha.vertical { grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 48px 32px; }
+.grelha.vertical .video { max-width: 340px; width: 100%; justify-self: center; }
+.grelha.vertical .media { aspect-ratio: 9 / 16; }
+.grelha.vertical video.media { object-fit: cover; background: #2B2B1C; }
 .video h3 { margin: 0; font-size: 26px; line-height: 1.15; }
 .video p { margin: 0; font-size: 16px; color: var(--texto-claro); }
 

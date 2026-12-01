@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1920" viewBox="0 0 360 640">
+  <!-- Capa de exemplo: Preparação de amostras biológicas -->
+  <defs>
+    <g id="pata">
+      <path d="M0 2c-3.2 0-6.7 3.8-6.7 6.9 0 2.1 1.6 3 3.2 3 1.4 0 2.3-.7 3.5-.7s2.1.7 3.5.7c1.6 0 3.2-.9 3.2-3C6.7 5.8 3.2 2 0 2z"/>
+      <ellipse cx="-7.4" cy="-1.8" rx="2.1" ry="2.7"/>
+      <ellipse cx="-3.2" cy="-6.3" rx="2.2" ry="2.9"/>
+      <ellipse cx="3.2" cy="-6.3" rx="2.2" ry="2.9"/>
+      <ellipse cx="7.4" cy="-1.8" rx="2.1" ry="2.7"/>
+    </g>
+    <path id="tubo" d="M-16 0v170a16 16 0 0 0 32 0V0z"/>
+  </defs>
+  <rect width="360" height="640" fill="#634227"/>
+  <!-- Pegadas decorativas -->
+  <g fill="#E2DCC3" opacity=".12">
+    <use href="#pata" transform="translate(60 80) rotate(-15) scale(1.4)"/>
+    <use href="#pata" transform="translate(98 126) rotate(15) scale(1.4)"/>
+    <use href="#pata" transform="translate(296 540) rotate(165) scale(1.4)"/>
+    <use href="#pata" transform="translate(310 92) rotate(30) scale(1.1)"/>
+    <use href="#pata" transform="translate(56 572) rotate(-35) scale(1.1)"/>
+  </g>
+  <!-- Tubos de ensaio -->
+  <g transform="translate(115 205)">
+    <path d="M-12 70v100a12 12 0 0 0 24 0V70z" fill="#C9CFA6"/>
+    <use href="#tubo" fill="none" stroke="#E2DCC3" stroke-width="4"/>
+    <rect x="-21" y="-6" width="42" height="9" rx="4" fill="#E2DCC3"/>
+  </g>
+  <g transform="translate(180 185)">
+    <path d="M-12 110v60a12 12 0 0 0 24 0V110z" fill="#E2DCC3"/>
+    <use href="#tubo" fill="none" stroke="#E2DCC3" stroke-width="4"/>
+    <rect x="-21" y="-6" width="42" height="9" rx="4" fill="#E2DCC3"/>
+  </g>
+  <g transform="translate(245 205)">
+    <path d="M-12 40v130a12 12 0 0 0 24 0V40z" fill="#899064"/>
+    <use href="#tubo" fill="none" stroke="#E2DCC3" stroke-width="4"/>
+    <rect x="-21" y="-6" width="42" height="9" rx="4" fill="#E2DCC3"/>
+  </g>
+  <!-- Suporte -->
+  <rect x="72" y="262" width="216" height="16" rx="6" fill="#E2DCC3"/>
+  <rect x="72" y="400" width="216" height="16" rx="6" fill="#E2DCC3"/>
+  <rect x="80" y="262" width="12" height="154" rx="4" fill="#E2DCC3"/>
+  <rect x="268" y="262" width="12" height="154" rx="4" fill="#E2DCC3"/>
+</svg>

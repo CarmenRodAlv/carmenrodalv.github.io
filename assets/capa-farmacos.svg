@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1920" viewBox="0 0 360 640">
+  <!-- Capa de exemplo: Administração de fármacos -->
+  <defs>
+    <g id="pata">
+      <path d="M0 2c-3.2 0-6.7 3.8-6.7 6.9 0 2.1 1.6 3 3.2 3 1.4 0 2.3-.7 3.5-.7s2.1.7 3.5.7c1.6 0 3.2-.9 3.2-3C6.7 5.8 3.2 2 0 2z"/>
+      <ellipse cx="-7.4" cy="-1.8" rx="2.1" ry="2.7"/>
+      <ellipse cx="-3.2" cy="-6.3" rx="2.2" ry="2.9"/>
+      <ellipse cx="3.2" cy="-6.3" rx="2.2" ry="2.9"/>
+      <ellipse cx="7.4" cy="-1.8" rx="2.1" ry="2.7"/>
+    </g>
+  </defs>
+  <rect width="360" height="640" fill="#E2DCC3"/>
+  <!-- Pegadas decorativas -->
+  <g fill="#49492F" opacity=".1">
+    <use href="#pata" transform="translate(290 70) rotate(20) scale(1.4)"/>
+    <use href="#pata" transform="translate(255 120) rotate(-5) scale(1.4)"/>
+    <use href="#pata" transform="translate(60 520) rotate(200) scale(1.4)"/>
+    <use href="#pata" transform="translate(100 572) rotate(170) scale(1.4)"/>
+    <use href="#pata" transform="translate(48 100) rotate(-25) scale(1.1)"/>
+  </g>
+  <!-- Seringa -->
+  <g transform="rotate(-38 180 300)">
+    <rect x="145" y="140" width="70" height="14" rx="6" fill="#49492F"/>
+    <rect x="172" y="150" width="16" height="52" fill="#49492F"/>
+    <rect x="135" y="196" width="90" height="12" rx="6" fill="#49492F"/>
+    <rect x="150" y="204" width="60" height="168" rx="8" fill="#49492F"/>
+    <rect x="157" y="276" width="46" height="88" rx="4" fill="#899064"/>
+    <g stroke="#E2DCC3" stroke-width="3" stroke-linecap="round">
+      <path d="M150 230h14M150 252h20M150 274h14M150 296h20M150 318h14M150 340h20"/>
+    </g>
+    <rect x="170" y="372" width="20" height="18" rx="3" fill="#49492F"/>
+    <rect x="178" y="388" width="4" height="72" rx="2" fill="#49492F"/>
+  </g>
+  <!-- Cápsula -->
+  <g transform="translate(96 478) rotate(32)">
+    <rect x="-32" y="-13" width="64" height="26" rx="13" fill="#899064"/>
+    <path d="M0-13h-19a13 13 0 0 0 0 26H0z" fill="#634227"/>
+  </g>
+  <!-- Comprimido -->
+  <circle cx="268" cy="492" r="17" fill="#634227"/>
+  <path d="M256 504l24-24" stroke="#E2DCC3" stroke-width="3" stroke-linecap="round"/>
+</svg>

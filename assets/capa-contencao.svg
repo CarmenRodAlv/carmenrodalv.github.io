@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1920" viewBox="0 0 360 640">
+  <!-- Capa de exemplo: Contenção segura -->
+  <defs>
+    <g id="pata">
+      <path d="M0 2c-3.2 0-6.7 3.8-6.7 6.9 0 2.1 1.6 3 3.2 3 1.4 0 2.3-.7 3.5-.7s2.1.7 3.5.7c1.6 0 3.2-.9 3.2-3C6.7 5.8 3.2 2 0 2z"/>
+      <ellipse cx="-7.4" cy="-1.8" rx="2.1" ry="2.7"/>
+      <ellipse cx="-3.2" cy="-6.3" rx="2.2" ry="2.9"/>
+      <ellipse cx="3.2" cy="-6.3" rx="2.2" ry="2.9"/>
+      <ellipse cx="7.4" cy="-1.8" rx="2.1" ry="2.7"/>
+    </g>
+  </defs>
+  <rect width="360" height="640" fill="#899064"/>
+  <!-- Pegadas decorativas -->
+  <g fill="#E2DCC3" opacity=".16">
+    <use href="#pata" transform="translate(52 70) rotate(-20) scale(1.4)"/>
+    <use href="#pata" transform="translate(92 118) rotate(10) scale(1.4)"/>
+    <use href="#pata" transform="translate(300 520) rotate(160) scale(1.4)"/>
+    <use href="#pata" transform="translate(262 572) rotate(190) scale(1.4)"/>
+    <use href="#pata" transform="translate(310 110) rotate(25) scale(1.1)"/>
+    <use href="#pata" transform="translate(50 560) rotate(-30) scale(1.1)"/>
+  </g>
+  <!-- Escudo (segurança) -->
+  <path d="M180 170l100 35v95c0 70-45 120-100 150-55-30-100-80-100-150v-95z" fill="#E2DCC3"/>
+  <!-- Cão -->
+  <g fill="#49492F">
+    <ellipse cx="133" cy="298" rx="16" ry="36" transform="rotate(22 133 298)"/>
+    <ellipse cx="227" cy="298" rx="16" ry="36" transform="rotate(-22 227 298)"/>
+    <ellipse cx="180" cy="305" rx="47" ry="52"/>
+  </g>
+  <ellipse cx="180" cy="333" rx="26" ry="20" fill="#C9CFA6"/>
+  <ellipse cx="180" cy="324" rx="9" ry="6" fill="#2B2B1C"/>
+  <path d="M180 330v9m-8 3q8 6 16 0" stroke="#2B2B1C" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+  <circle cx="163" cy="295" r="5" fill="#E2DCC3"/>
+  <circle cx="197" cy="295" r="5" fill="#E2DCC3"/>
+</svg>

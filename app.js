@@ -16,30 +16,66 @@
 
   document.getElementById('foto').alt = 'Fotografia de ' + c.nome;
 
+  const ICONE_PLAY =
+    '<span class="play" aria-hidden="true"><svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg></span>';
+
+  // Cria o leitor do vídeo (YouTube ou ficheiro). Depois de clicar na capa, começa logo a tocar.
+  function criarLeitor(v, tocarJa) {
+    tocarJa = tocarJa !== false;
+    let el;
+    if (v.youtube) {
+      el = document.createElement('iframe');
+      el.src = 'https://www.youtube-nocookie.com/embed/' + v.youtube + (tocarJa ? '?autoplay=1' : '');
+      el.title = v.titulo;
+      el.allow = 'accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture; fullscreen';
+      el.allowFullscreen = true;
+    } else {
+      el = document.createElement('video');
+      el.src = v.ficheiro;
+      el.controls = true;
+      el.preload = 'metadata';
+      el.playsInline = true;
+      if (tocarJa) el.autoplay = true;
+    }
+    el.classList.add('media');
+    return el;
+  }
+
   const lista = document.getElementById('lista-videos');
+  if (c.videosVerticais !== false) lista.classList.add('vertical');
   c.videos.forEach(function (v, i) {
     const art = document.createElement('article');
     art.className = 'video';
 
+    const temVideo = !!(v.youtube || v.ficheiro);
+    // Capa: a imagem indicada em conteudo.js; se não houver, a miniatura do YouTube
+    const capa = v.capa || (v.youtube ? 'https://i.ytimg.com/vi/' + v.youtube + '/hqdefault.jpg' : '');
+
     let media;
-    if (v.youtube) {
-      media = document.createElement('iframe');
-      media.src = 'https://www.youtube-nocookie.com/embed/' + v.youtube;
-      media.title = v.titulo;
-      media.allow = 'accelerometer; encrypted-media; gyroscope; picture-in-picture; fullscreen';
-      media.allowFullscreen = true;
-      media.loading = 'lazy';
-    } else if (v.ficheiro) {
-      media = document.createElement('video');
-      media.src = v.ficheiro;
-      media.controls = true;
-      media.preload = 'metadata';
+    if (capa) {
+      // Mostra a capa com o botão de play; o vídeo só carrega quando se clica
+      media = document.createElement(temVideo ? 'button' : 'div');
+      media.className = 'capa';
+      const img = document.createElement('img');
+      img.src = capa;
+      img.alt = '';
+      media.appendChild(img);
+      media.insertAdjacentHTML('beforeend', ICONE_PLAY);
+      if (temVideo) {
+        media.type = 'button';
+        media.setAttribute('aria-label', 'Reproduzir vídeo: ' + v.titulo);
+        media.addEventListener('click', function () {
+          media.replaceWith(criarLeitor(v));
+        });
+      } else {
+        media.insertAdjacentHTML('beforeend', '<span class="em-breve">Vídeo em breve</span>');
+      }
+    } else if (temVideo) {
+      media = criarLeitor(v, false);
     } else {
       media = document.createElement('div');
       media.className = 'reservado';
-      media.innerHTML =
-        '<span class="play" aria-hidden="true"><svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg></span>' +
-        '<span>Vídeo ' + (i + 1) + ' — brevemente</span>';
+      media.innerHTML = ICONE_PLAY + '<span>Vídeo ' + (i + 1) + ' — brevemente</span>';
     }
     media.classList.add('media');
 
