@@ -16,6 +16,15 @@
 
   document.getElementById('foto').alt = 'Fotografia de ' + c.nome;
 
+  // Mede a altura real da barra do topo, para cada bloco ocupar exatamente a janela
+  const topo = document.querySelector('.topo');
+  function medirTopo() {
+    document.documentElement.style.setProperty('--altura-topo', topo.offsetHeight + 'px');
+  }
+  medirTopo();
+  window.addEventListener('resize', medirTopo);
+  if (document.fonts) document.fonts.ready.then(medirTopo);
+
   const ICONE_PLAY =
     '<span class="play" aria-hidden="true"><svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg></span>';
 

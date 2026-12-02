@@ -149,6 +149,36 @@ button.capa:hover .play { transform: translate(-50%, -50%) scale(1.1); }
 }
 
 
+/* Computador: cada bloco ocupa exatamente a altura da janela e o scroll "encaixa" em cada um.
+   (Não se aplica a telemóveis nem a janelas muito pequenas.) */
+:root { --altura-topo: 69px; --altura-rodape: 80px; }
+@media (min-width: 900px) and (min-height: 600px) {
+  html { scroll-snap-type: y mandatory; scroll-padding-top: var(--altura-topo); }
+  section[id] { scroll-margin-top: 0; }
+  .hero, .tecnicas, .sobre { scroll-snap-align: start; }
+
+  /* Página inicial: janela menos a barra do topo */
+  .hero { height: calc(100svh - var(--altura-topo)); min-height: 0; }
+  .hero-foto { min-height: 0; height: 100%; }
+
+  /* Vídeos: o tamanho dos vídeos ajusta-se para tudo caber na janela */
+  .tecnicas {
+    height: calc(100svh - var(--altura-topo)); padding: 0;
+    display: flex; flex-direction: column; justify-content: center;
+  }
+  .tecnicas .contentor { width: 100%; gap: clamp(20px, 3.5svh, 48px); }
+  .grelha.vertical { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 32px; }
+  .grelha.vertical .video { max-width: none; }
+  .grelha.vertical .media { width: min(100%, 340px, calc((100svh - var(--altura-topo) - 320px) * 9 / 16)); }
+
+  /* Sobre mim + rodapé: juntos ocupam a janela */
+  .sobre {
+    min-height: calc(100svh - var(--altura-topo) - var(--altura-rodape));
+    padding-top: 48px; padding-bottom: 48px; align-content: center; align-items: center;
+  }
+  .rodape { height: var(--altura-rodape); padding-top: 0; padding-bottom: 0; align-items: center; }
+}
+
 /* Cursor em forma de pegada de cão (o ponto de clique é o dedo de cima à esquerda) */
 html, body { cursor: url("assets/huella.svg") 10 7, auto; }
 a, button, [role="button"], summary, label { cursor: url("assets/huella-link.svg") 10 7, pointer; }
