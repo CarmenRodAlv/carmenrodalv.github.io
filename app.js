@@ -19,6 +19,15 @@
   const ICONE_PLAY =
     '<span class="play" aria-hidden="true"><svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg></span>';
 
+  // Aceita o código do vídeo ou qualquer link do YouTube e devolve só o código
+  // (youtu.be/CODIGO, youtube.com/watch?v=CODIGO, youtube.com/shorts/CODIGO, ...)
+  function codigoYoutube(texto) {
+    texto = (texto || '').trim();
+    const m = texto.match(/(?:youtu\.be\/|[?&]v=|\/shorts\/|\/embed\/|\/live\/)([\w-]{11})/);
+    return m ? m[1] : texto;
+  }
+  c.videos.forEach(function (v) { v.youtube = codigoYoutube(v.youtube); });
+
   // Cria o leitor do vídeo (YouTube ou ficheiro). Depois de clicar na capa, começa logo a tocar.
   function criarLeitor(v, tocarJa) {
     tocarJa = tocarJa !== false;

@@ -36,7 +36,7 @@ const CONTEUDO = {
   // true = vídeos gravados na vertical (telemóvel); false = vídeos na horizontal
   videosVerticais: true,
 
-  // Para cada vídeo, preencha UMA destas opções:
+  // Para cada vídeo, preencha UMA destas opções (pode colar o link completo do YouTube):
   //   youtube:  o código do vídeo no YouTube (ex.: 'dQw4w9WgXcQ'
   //             de https://www.youtube.com/watch?v=dQw4w9WgXcQ)
   //   ficheiro: caminho de um vídeo .mp4 na pasta "videos" (ex.: 'videos/contencao.mp4')
@@ -57,7 +57,7 @@ const CONTEUDO = {
     {
       titulo: 'Administração de fármacos',
       descricao:
-        'Explicação da técnica: vias de administração, materiais,' + 
+        'Explicação da técnica: vias de administração, materiais, ' +
         'precauções e passos a seguir.',
       youtube: 'https://youtu.be/Xq8M63Y76wM?is=Sr4LeJQuX_fHZ28v',
       ficheiro: '',
@@ -66,7 +66,7 @@ const CONTEUDO = {
     {
       titulo: 'Preparação de amostras biológicas',
       descricao:
-        'Explicação da técnica: tipo de amostra, material necessário,' +
+        'Explicação da técnica: tipo de amostra, material necessário, ' +
         'tratamento da amostra e análise de resultados.',
       youtube: 'https://youtu.be/neTtMuOU-PU?is=sPzDhBn2Ohq8-aDf',
       ficheiro: '',
