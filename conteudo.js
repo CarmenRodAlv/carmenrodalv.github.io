@@ -1,4 +1,4 @@
-/* ============================================================
+ /* ============================================================
    CONTEÚDO DO PORTEFÓLIO
    ------------------------------------------------------------
    Edite APENAS o texto entre aspas '...'.
@@ -27,9 +27,9 @@ const CONTEUDO = {
 
   // ---------- Texto "Sobre mim" ----------
   sobreMim:
-    'Atualmente estudo cuidados veterinários com o objetivo de ingressar' + 
-    'na licenciatura em enfermagem veterinária. Tenho interesse por' + 
-    'diversas áreas da saúde e do bem-estar animal, e neste portefólio' + 
+    'Atualmente estudo cuidados veterinários com o objetivo de ingressar ' + 
+    'na licenciatura em enfermagem veterinária. Tenho interesse por ' + 
+    'diversas áreas da saúde e do bem-estar animal, e neste portefólio ' + 
     'apresento algumas das técnicas em animais de companhia que tenho vindo a aprender. ',
 
   // ---------- Vídeos ----------
